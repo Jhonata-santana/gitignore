@@ -1,0 +1,42 @@
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar configurações locais e editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Ignorar arquivos de build/depuração locais
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Ignorar arquivos temporários e caches
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Ignorar arquivos de pacote e distribuição
+dist/
+build/
+coverage/
+
+# Ignorar arquivos de sistema do Windows
+ehthumbs.db
+Icon?
+
+# Ignorar arquivos de ambiente
+.env
+.env.local
+.env.*.local
